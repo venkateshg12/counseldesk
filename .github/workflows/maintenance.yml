@@ -8,6 +8,10 @@ on:
 
 jobs:
   run:
+    # No production environment yet, so scheduled runs are skipped (not failed).
+    # After setting the secrets/variables below, set the repository variable
+    # MAINTENANCE_ENABLED=true. Manual runs always execute.
+    if: github.event_name == 'workflow_dispatch' || vars.MAINTENANCE_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

@@ -136,7 +136,7 @@ GitHub Actions workflows live in [`.github/workflows`](.github/workflows):
 
 - [`ci.yml`](.github/workflows/ci.yml): build, typecheck, lint and unit tests, then integration and Playwright tests with Postgres and Redis service containers.
 - [`evals.yml`](.github/workflows/evals.yml): runs the CI eval subset against the live model and fails the build below these thresholds. It needs an `NVIDIA_API_KEY` secret and skips without one.
-- [`maintenance.yml`](.github/workflows/maintenance.yml): scheduled jobs that re-queue unsent lead emails and apply data retention. It targets a production environment that does not exist yet.
+- [`maintenance.yml`](.github/workflows/maintenance.yml): scheduled jobs that re-queue unsent lead emails and apply data retention. It targets a production environment that does not exist yet, so scheduled runs are skipped until the repository variable `MAINTENANCE_ENABLED` is set to `true`.
 
 | Gate metric      | Minimum |
 | :--------------- | ------: |
