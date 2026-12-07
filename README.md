@@ -407,7 +407,7 @@ The attorney with the fewest upcoming appointments and recent leads is chosen. A
 | Type        | Tests | Covers                                                                           |
 | :---------- | ----: | :------------------------------------------------------------------------------- |
 | Unit        |    91 | Ranking, citations, JSON repair, booking slots, content splitting, stream parser |
-| Integration |    51 | The API against real PostgreSQL and Redis, with a scripted fake model            |
+| Integration |    57 | The API against real PostgreSQL and Redis, with a scripted fake model            |
 | End to end  |    12 | Chat, booking, lead-to-staff flow, password reset, accessibility                 |
 | Evals       |    61 | Answer quality on the live model; 12 of them form the CI gate                    |
 

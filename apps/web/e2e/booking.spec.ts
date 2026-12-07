@@ -48,5 +48,7 @@ test("a visitor books a time, then cancels it from the manage link", async ({
 
   // The link is dead after cancelling.
   await page.reload();
-  await expect(page.getByRole("alert")).toContainText("no longer valid");
+  await expect(page.locator('p[role="alert"]')).toContainText(
+    "no longer valid",
+  );
 });
